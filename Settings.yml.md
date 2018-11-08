@@ -2,31 +2,24 @@
 The first step after you have installed is to check your Settings.yml.  
 Here I will explain it setting by setting.
 
-If you have WorldEdit installed and wish to make and use regions then set this to true.
-
+If you have WorldEdit installed and wish to make and use regions then set this to true.  
 `Use-Regions: false`
 
-Set this to true if you dont want blocks to be regenerated in Towny towns.
-
+Set this to true if you dont want blocks to be regenerated in Towny towns.  
 `Towny-Support: false`
 
-If you wish to cancel all other blocks broken besides the blocks in Blocklist.yml set this to true.
-
+If you wish to cancel all other blocks broken besides the blocks in Blocklist.yml set this to true.  
 `Disable-Other-Break: false`
 
-If you wish to cancel all other blocks broken in the region then set this to true.
-
+If you wish to cancel all other blocks broken in the region then set this to true.  
 `Disable-Other-Break-Region: false`
 
-This setting cancels the regeneration when a player uses bone meal on a crop.
-
+This setting cancels the regeneration when a player uses bone meal on a crop.  
 `Bone-Meal-Override: false`
 
-Add the worlds you wish to use BlockRegen in to this list.
-
+Add the worlds you wish to use BlockRegen in to this list.  
 `Worlds-Enabled:  `  
  `- world`  
  `- world_nether`
-  
-  
+   
 The always up-to-date default Settings.yml can be find [here](https://github.com/Aurorion/BlockRegen/blob/master/Settings.yml).

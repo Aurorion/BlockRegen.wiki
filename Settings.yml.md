@@ -1,5 +1,5 @@
 # Settings.yml
-The first step after you have installed is to check your Settings.yml.
+The first step after you have installed is to check your Settings.yml.  
 Here I will explain it setting by setting.
 
 If you have WorldEdit installed and wish to make and use regions then set this to true.
@@ -24,4 +24,9 @@ This setting cancels the regeneration when a player uses bone meal on a crop.
 
 Add the worlds you wish to use BlockRegen in to this list.
 
-`Worlds-Enabled:`
+`Worlds-Enabled:  `  
+ `- world`  
+ `- world_nether`
+  
+  
+The always up-to-date default Settings.yml can be find [here](https://github.com/Aurorion/BlockRegen/blob/master/Settings.yml).

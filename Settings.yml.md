@@ -2,6 +2,12 @@
 The first step after you have installed is to check your Settings.yml.  
 Here I will explain it setting by setting.
 
+Get notified when there is a new version available.  
+`Update-Checker: true`
+
+Use the build in nature restorer. This stores all blocks broken/placed from the beginning BlockRegen is installed.  
+`Use-Restorer: false`
+
 If you have WorldEdit installed and wish to make and use regions then set this to true.  
 `Use-Regions: false`
 

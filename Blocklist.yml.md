@@ -33,9 +33,8 @@ You can check what job and what level a player needs to be.
 Format: Job;Level.  
 `jobs-check: Farmer;2`
 
-On break there can be particles displayed.
-`particles: flame_crown`
-
+On break there can be particles displayed.  
+`particles: flame_crown`  
 Currently you can use these options:
 - flame_crown
 - fireworks

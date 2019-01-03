@@ -35,6 +35,7 @@ Format: Job;Level.
 
 On break there can be particles displayed.
 `particles: flame_crown`
+
 Currently you can use these options:
 - flame_crown
 - fireworks

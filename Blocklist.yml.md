@@ -29,6 +29,10 @@ This option allows you to set a tool that people need to have to break the block
 If they don't have this tool they get an error message (Messages.yml).  
 `tool-required: DIAMOND_PICKAXE, IRON_PICKAXE`
 
+Just like tool requirement, you can also require enchants.  
+Format is the same as "tool-required" but with enchantments ofcourse.  
+`enchant-required: LOOT_BONUS_BLOCKS, MENDING`
+
 You can check what job and what level a player needs to be.  
 Format: Job;Level.  
 `jobs-check: Farmer;2`

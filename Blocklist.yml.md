@@ -31,6 +31,7 @@ If they don't have this tool they get an error message (Messages.yml).
 
 Just like tool requirement, you can also require enchants.  
 Format is the same as "tool-required" but with enchantments ofcourse.  
+List of enchantments can be found [here](https://www.digminecraft.com/lists/enchantment_list_pc.php).  
 `enchant-required: LOOT_BONUS_BLOCKS, MENDING`
 
 You can check what job and what level a player needs to be.  
